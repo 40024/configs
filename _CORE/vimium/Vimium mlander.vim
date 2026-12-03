@@ -1,5 +1,3 @@
-# Insert your preferred key mappings here.
-
 map j goBack
 map p goForward
 map k scrollDown
@@ -13,6 +11,7 @@ map U scrollFullPageUp
 map D scrollFullPageDown
 map F enterFindMode
 map a enterInsertMode
+map s LinkHints.activateMode
 
 map t createTab
 unmap <c-e>
@@ -21,3 +20,4 @@ unmap zi
 unmap zo
 unmap z0
 unmap o
+unmap /

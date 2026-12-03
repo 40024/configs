@@ -1,5 +1,3 @@
-# Insert your preferred key mappings here.
-
 map h goBack
 map l goForward
 map j scrollDown
