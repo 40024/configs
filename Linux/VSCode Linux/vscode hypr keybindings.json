@@ -1350,7 +1350,7 @@
     {
         "key": "/",
         "command": "actions.find",
-        "when": "editorFocus && editorIsOpen && neovim.mode != 'insert'"
+        "when": "editorFocus && editorIsOpen && neovim.mode == 'normal'"
     },
     {
         "key": "ctrl+k ctrl+l",
