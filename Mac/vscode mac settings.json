@@ -1,6 +1,5 @@
 {
   "telemetry.telemetryLevel": "off",
-  "workbench.colorTheme": "Monokai++ Unified",
   "files.autoSave": "afterDelay",
   "workbench.startupEditor": "none",
   "git.autofetch": "all",
@@ -40,6 +39,23 @@
     "textMateRules": [
       {
         "scope": [
+          "constant.other",
+        ],
+        "settings": {
+          "foreground": "#00b7ff"
+        }
+      },
+      {
+        "scope": [
+          "string",
+          "constant.numeric"
+        ],
+        "settings": {
+          "foreground": "#E6DB74"
+        }
+      },
+      {
+        "scope": [
           "comment"
         ],
         "settings": {
@@ -65,8 +81,12 @@
       {
         "scope": [
           "source.python",
+          "source.go",
+          "source.js",
+          "source.cpp",
           "variable.parameter",
-          "meta.function-call"
+          "meta.function-call",
+          // "variable.other" // Enable when not working on python, break python
         ],
         "settings": {
           "foreground": "#49E0FD"
@@ -74,11 +94,18 @@
       },
       {
         "scope": [
-          "string",
-          "constant.numeric"
+          "storage.type.js",
+          "storage.modifier.specifier.const.cpp"
         ],
         "settings": {
-          "foreground": "#E6DB74"
+          // "foreground": "#F92672"
+          "foreground": "#2BE98A"
+        }
+      },
+      {
+        "scope": "keyword.function.go",
+        "settings": {
+          "foreground": "#2BE98A"
         }
       },
       {
@@ -89,18 +116,9 @@
           "foreground": "#569CD6"
         }
       },
-      {
-        "scope": [
-          "constant.other",
-        ],
-        "settings": {
-          "foreground": "#00b7ff"
-        }
-      },
     ]
   },
   "editor.hover.hidingDelay": 0,
-  "editor.hover.sticky": false,
   "gitTreeCompare.diffMode": "merge",
   "editor.fontFamily": "'JetBrainsMono Nerd Font', Menlo, Monaco, 'Courier New', monospace",
   "editor.dragAndDrop": false,
@@ -112,16 +130,14 @@
   "chat.agent.enabled": false,
   "chat.focusWindowOnConfirmation": false,
   "telemetry.feedback.enabled": false,
-  "diffEditor.renderSideBySide": true,
-  "terminal.external.osxExec": "ghostty",
+  "diffEditor.renderSideBySide": false,
+  "terminal.external.osxExec": "kitty",
   "vscode_custom_css.imports": [],
   "animations.Default-Duration": 100,
   "animations.UseCursorColorForCursorAnimation": true,
   "animations.CursorAnimation": true,
-  "python.analysis.typeCheckingMode": "basic",
   "indenticator.color.dark": "#4E8DC2",
   "codeglow.onlyInZenMode": true,
-  "basedpyright.analysis.diagnosticMode": "workspace",
   "basedpyright.analysis.typeCheckingMode": "off",
   "animations.Enabled": true,
   "animations.Install-Method": "Custom UI Style",
@@ -135,6 +151,18 @@
   "chat.disableAIFeatures": true,
   "terminal.integrated.suggest.enabled": false,
   "githubPullRequests.createOnPublishBranch": "never",
+  "workbench.layoutControl.enabled": false,
+  "workbench.browser.showInTitleBar": true,
+  "window.commandCenter": false,
+  "workbench.editor.useModal": "off",
+  "claudeCode.useTerminal": true,
+  "workbench.colorTheme": "Monokai++ Unified",
   "editor.minimap.enabled": false,
   "workbench.experimental.modernUI": false,
+  "githubPullRequests.fileListLayout": "tree",
+  "githubPullRequests.hideViewedFiles": false,
+  "editor.hover.sticky": false,
+  "terminal.integrated.profiles.osx": {
+    "lazygit": { "path": "lazygit" }
+  }
 }

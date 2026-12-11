@@ -774,10 +774,6 @@
         "when": "terminalProcessSupported || terminalFocus && terminalWebExtensionContributedProfile"
     },
     {
-        "key": "ctrl+shift+c",
-        "command": "gitTreeCompare.openAllChanges"
-    },
-    {
         "key": "cmd+k cmd+z",
         "command": "workbench.action.toggleZenMode",
         "when": "!isAuxiliaryWindowFocusedContext"
@@ -1200,5 +1196,29 @@
     {
         "key": "cmd+s shift+cmd+a",
         "command": "workbench.action.splitEditorLeft"
+    },
+    {
+        "key": "ctrl+shift+c",
+        "command": "pr.openAllDiffs"
+    },
+    {
+        "key": "/",
+        "command": "actions.find",
+        "when": "editorFocus && editorIsOpen && neovim.mode != 'insert'"
+    },
+    {
+        "key": "cmd+k cmd+l",
+        "command": "workbench.action.terminal.newWithProfile",
+        "args": { "profileName": "lazygit" }
+    },
+    {
+        "key": "cmd+k cmd+o",
+        "command": "workbench.action.terminal.moveToEditor",
+        "when": "terminalFocus"
+    },
+    {
+        "key": "cmd+k cmd+l",
+        "command": "-editor.toggleFold",
+        "when": "editorTextFocus && foldingEnabled"
     }
 ]

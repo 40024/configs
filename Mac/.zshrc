@@ -51,12 +51,13 @@ source ~/.zshrc_core.sh
 alias ips="ifconfig | grep 'inet ' | grep -Fv 127.0.0.1 | awk '{print $2}' "
 alias code="/Applications/VSCode.app/Contents/Resources/app/bin/code"
 alias scli="python /Users/user/Dev/servo-cli/main.py"
-alias tmux-start='~/bin/tmux-start.sh'
-alias t='tmux'
-alias y='yazi'
-alias o='optimus'
+alias tmux-start="~/bin/tmux-start.sh"
+alias t="tmux"
+alias y="yazi"
+alias ra="python ~/bin/better_radar.py"
+alias o="optimus"
 
-p() { git add . && git commit -m '${*:-update: $(git diff --cached --name-only | head -5 | xargs basename -a | paste -sd, -)}' && git push; }
+p() { git add . && git commit -m "${*:-Update: $(git diff --cached --name-only | head -5 | xargs basename -a | paste -sd, -)}" && git push; }
 
 # Pingm custom script
 function pingm() {
