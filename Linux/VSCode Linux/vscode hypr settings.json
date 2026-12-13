@@ -115,7 +115,8 @@
 					"storage.type.js",
 					"storage.modifier.specifier.const.cpp",
 					"keyword.function.go",
-					"keyword.local.lua"
+					"keyword.local.lua",
+					"entity.name.type.go"
 				],
 				"settings": {
 					"foreground": "#2BE98A"

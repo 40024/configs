@@ -1,6 +1,7 @@
 
 # Updates aren't real
 DISABLE_UPDATE_PROMPT=true
+zstyle ':omz:update' mode disabled
 
 # Preferred editor for local and remote sessions
 if [[ -n $SSH_CONNECTION ]]; then

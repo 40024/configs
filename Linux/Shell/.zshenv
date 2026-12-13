@@ -174,7 +174,7 @@ if [ -t 1 ]; then
 
     # Helpful aliases
     if [[ -x "$(which eza)" ]]; then
-        alias l='eza -lh --icons=auto'
+        alias l='eza -1 --icons=auto'
         alias ll='eza -lha --icons=auto --sort=name --group-directories-first'
         alias ld='eza -lhD --icons=auto'
         alias lt='eza --icons=auto --tree'
@@ -204,4 +204,3 @@ if [ -t 1 ]; then
     add-zsh-hook -Uz precmd slow_load_warning
     # add-zsh-hook zshexit cleanup
 fi
-
