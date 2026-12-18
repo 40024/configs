@@ -50,7 +50,9 @@ alias nk='kitty $(pwd) &'
 alias avenv="source venv/bin/activate"
 alias lg='lazygit'
 alias py='python'
+alias y='yazi'
 alias e='exit'
+alias o='opencode'
 
 # Pyenv
 export PYENV_ROOT="$HOME/.pyenv"
