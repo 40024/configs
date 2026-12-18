@@ -52,6 +52,12 @@
 - kpxc
 - gnome keyring
 
+## Interactive firewall
+Opensnitch
+
+## Speech to Text
+Vocalinux
+
 
 
 # Most pacman dep names
