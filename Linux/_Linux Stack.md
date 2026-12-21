@@ -37,7 +37,6 @@
 - nwg displays
 - satty
 - loupe
-- shotcut
 - swww
 - wlsunset
 - footage (flatpak install flathub io.gitlab.adhami3310.Footage)
