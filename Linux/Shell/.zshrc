@@ -23,7 +23,7 @@ alias pbcopy='wl-copy'
 alias pbcopy='wl-copy'
 alias xsel='wl-copy'
 # Shortcuts for existing
-alias open='dolphin'
+alias d='dolphin'
 alias q='qalc'
 alias ts='sudo timeshift'
 # My ~/bin scripts
@@ -36,7 +36,6 @@ alias mcalc='python "/home/v/Documents/sync-docs/Obsidian Vault/Food/_Macros/Cal
 alias p='/home/v/bin/pacman_names_wrapper.sh'
 alias sink_combine='python /home/v/bin/sink_combine.py'
 alias wh='python /home/v/bin/wh.py'
-
 
 
 # Source main config
