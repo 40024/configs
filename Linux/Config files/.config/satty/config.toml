@@ -3,8 +3,6 @@
 fullscreen = false
 # Exit directly after copy/save action
 early-exit = false
-# Draw corners of rectangles round if the value is greater than 0 (0 disables rounded corners)
-corner-roundness = 12
 # Select the tool on startup [possible values: pointer, crop, line, arrow, rectangle, text, marker, blur, brush]
 initial-tool = "brush"
 # Configure the command to be called on copy, for example `wl-copy`
@@ -20,8 +18,6 @@ save-after-copy = false
 default-hide-toolbars = true
 # Experimental (since 0.20.0): whether window focus shows/hides toolbars. This does not affect initial state of toolbars, see default-hide-toolbars.
 focus-toggles-toolbars = false
-# Fill shapes by default (since 0.20.0)
-default-fill-shapes = false
 # The primary highlighter to use, the other is accessible by holding CTRL at the start of a highlight [possible values: block, freehand]
 primary-highlighter = "block"
 # Disable notifications
@@ -34,10 +30,7 @@ actions-on-right-click = []
 actions-on-enter = ["save-to-clipboard"]
 # Actions to trigger on Escape key (order is important)
 # [possible values: save-to-clipboard, save-to-file, exit]
-actions-on-escape = ["exit"]
-# Action to perform when the Enter key is pressed [possible values: save-to-clipboard, save-to-file]
-# Deprecated: use actions-on-enter instead
-action-on-enter = "save-to-clipboard"
+actions-on-escape = []
 # Right click to copy
 # Deprecated: use actions-on-right-click instead
 right-click-copy = false
@@ -46,19 +39,57 @@ no-window-decoration = true
 # experimental feature: adjust history size for brush input smooting (0: disabled, default: 0, try e.g. 5 or 10)
 brush-smooth-history-size = 0
 
-# Tool selection keyboard shortcuts (since 0.20.0)
+# Styles (since 0.23.0): replaces corner-roundness and default-fill-shapes from [general]
+[style]
+# Fill shapes by default
+fill = false
+# Radius of rounded corners in pixels (0 disables rounded corners)
+corner-radius = 0
+
+# Tool selection keyboard shortcuts (since 0.23.0): "KEY" = "TOOL"
+# Left half of a QWERTY Moonlander only. Shift+key is a related tool, e.g. Shift+D blackout next to D blur.
 [keybinds]
-pointer = "q"
-brush = "w"
-marker = "e"
-rectangle = "r"
-text = "t"
-crop = "c"
-highlight = "g"
-arrow = "z"
-blur = "d"
-line = "a"
-ellipse = "c"
+# Tools
+"v" = "pointer"
+# Esc returns to the pointer tool instead of exiting satty
+"Escape" = "pointer"
+"c" = "crop"
+"t" = "text"
+"r" = "rectangle"
+"e" = "ellipse"
+"z" = "marker"
+"a" = "arrow"
+"<Shift>a" = "line"
+"b" = "pen"
+"<Shift>b" = "brush"
+"g" = "highlight"
+"<Shift>g" = "highlighter"
+"d" = "blur"
+"<Shift>d" = "blackout"
+"s" = "none"
+"<Shift>s" = "none"
+"<Shift>t" = "image"
+# Style, size and histor
+"f" = "toggle-fill"
+"<Shift>r" = "toggle-round-caps"
+"w" = "focus-size"
+"<Shift>w" = "cycle-size"
+"<Control>z" = "undo"
+"<Shift><Control>z" = "redo"
+"<Control>s" = "save-to-file"
+# Unbind defaults the scheme replaced or dropped
+"p" = "none"
+"h" = "none"
+"i" = "none"
+"m" = "none"
+"u" = "none"
+"<Shift>u" = "none"
+"o" = "none"
+"k" = "none"
+"minus" = "none"
+"<Control>y" = "none"
+"x" = "pen"
+"<Shift>x" = "none"
 
 # Font to use for text annotations
 [font]
@@ -70,9 +101,7 @@ style = "Regular"
 # These will be shown in the toolbar for quick selection
 palette = [
     "#ffffff",  # White
-    "#dc143c",    # Red
     "#ffd700",    # Yellow
-    "#008000",    # Green
     ]
 
 
