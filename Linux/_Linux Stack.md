@@ -40,6 +40,7 @@
 - shotcut
 - swww
 - wlsunset
+- footage (flatpak install flathub io.gitlab.adhami3310.Footage)
 
 ## Status Bars
 - waybar
